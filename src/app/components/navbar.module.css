@@ -1,0 +1,33 @@
+.navbar {
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  /* Très légère ombre portée en bas uniquement */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navList {
+  list-style: none; /* Enlève les puces */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* Espace entre les liens */
+}
+
+.navItem {
+  margin: 0;
+  padding: 0;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #111111;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.navLink:hover {
+  opacity: 0.5; /* Effet minimaliste au survol sans ajouter de couleur */
+}
