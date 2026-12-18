@@ -1,0 +1,113 @@
+.profile {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 24px;
+    color: #333;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    font-size: 2.5rem;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+
+.heading > span {
+    color: #888;
+}
+
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.type {
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: #e6f2e5;
+    color: #386b3b;
+    text-transform: capitalize;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.imageSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f0;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.mainImage {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+.profiles {
+    margin: 30px 0;
+}
+
+.profiles h2,
+.information h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.profileGallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.thumbnail,
+.selected {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.thumbnail img,
+.selected img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.thumbnail span,
+.selected span {
+    font-size: 12px;
+    color: #555;
+}
+
+.selected {
+    border: 2px solid #65a96b;
+    background: #f0f7ef;
+}
+
+.thumbnail:hover {
+    background: #f5f5f5;
+}
+
+.information {
+    margin-top: 35px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fafaf7;
+}

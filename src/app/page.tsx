@@ -5,7 +5,9 @@ import RootLayout from './layout';
  const Page = () => {
     return (
         <>
-            
+            <section>
+                <h1>Welcome in the Pokedex App</h1>
+            </section>
         </>
     )
 }

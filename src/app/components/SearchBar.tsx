@@ -3,7 +3,7 @@ import { useState } from 'react';
 import styles from './css/pokemonSearch.module.css';
 import { PokeCard } from './PokeCard';
 import { Pokemon } from '@/pokemons/page';
-import Link from 'next/link';
+
 
 export default function PokemonSearch({ pokemons }: { pokemons: Pokemon[] }) {
   const [query, setQuery] = useState('');
@@ -27,9 +27,7 @@ export default function PokemonSearch({ pokemons }: { pokemons: Pokemon[] }) {
       ) : (
         <ul className={styles.grid}>
           {filteredPokemons.map(({ id, name }) => (
-            <Link href={`/pokemon/${name.toLowerCase()}`}>
               <PokeCard id={id} name={name} imageUrl={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`} />
-            </Link>
           ))}
         </ul>
       )}

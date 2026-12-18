@@ -1,0 +1,17 @@
+.detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.title {
+    color: #777;
+    font-size: 14px;
+}
+
+.content {
+    font-weight: 600;
+    color: #333;
+}
