@@ -1,14 +1,12 @@
 'use client';
-
 import { useState } from 'react';
-import styles from './pokemonSearch.module.css';
-
-type Pokemon = { id: number; name: string };
+import styles from './css/pokemonSearch.module.css';
+import { PokeCard } from './PokeCard';
+import {Pokemon} from '@/pokemons/page'
 
 export default function PokemonSearch({ pokemons }: { pokemons: Pokemon[] }) {
   const [query, setQuery] = useState('');
 
-  
   const filteredPokemons = pokemons.filter((pokemon) =>
     pokemon.name.toLowerCase().includes(query.toLowerCase())
   );
@@ -24,14 +22,12 @@ export default function PokemonSearch({ pokemons }: { pokemons: Pokemon[] }) {
       />
 
       {filteredPokemons.length === 0 ? (
-        <p className={styles.empty}>Aucun Pokémon trouvé pour « {query} ».</p>
+        <p className={styles.empty}>Aucun Pokémon trouvé pour <span>« {query} ».</span></p>
       ) : (
         <ul className={styles.grid}>
-          {filteredPokemons.map((pokemon) => (
-            <li key={pokemon.name} className={styles.card}>
-              {pokemon.name}
-            </li>
-          ))}
+          {filteredPokemons.map(({ id, name }) => (
+            <PokeCard id={id} name={name} imageUrl={`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`}/>
+        ))}
         </ul>
       )}
     </div>

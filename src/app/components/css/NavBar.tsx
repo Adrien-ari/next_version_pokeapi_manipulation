@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import styles from "@/components/navbar.module.css"
+import styles from "@/components/css/navbar.module.css"
 const NavBar = () => {
     return (
     <nav className={styles.navbar}>
